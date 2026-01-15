@@ -1,0 +1,14 @@
+.c-image{
+
+    &__logo{
+        width:250px;
+        position:relative;
+        left:30px;
+    }
+
+    &__menu{
+        display: block;
+        width:50%;
+        height:auto;
+    }
+}

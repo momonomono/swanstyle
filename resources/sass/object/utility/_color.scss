@@ -1,0 +1,18 @@
+.u-bg{
+
+    &__main{
+        background:$color-bg__body;
+    }
+
+    &__header{
+        background: $color-bg__header;
+    }
+
+    &__white{
+        background:$color-bg__white;
+    }
+
+    &__gray{
+        background: $color-bg__gray--light;
+    }
+}
